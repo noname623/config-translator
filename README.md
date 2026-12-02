@@ -314,3 +314,16 @@ printf 'x := 1\nx := 2\n' | ./run.sh -o out.xml
 
 Синтаксическая ошибка (например, `{1 2}` или `{1,}`) выводится в виде
 `Синтаксическая ошибка, строка N, столбец M: <сообщение ANTLR>`.
+
+## 5. Проверка функционала по этапам
+
+Разработка разбита на этапы, у каждого этапа своя ветка и своя инструкция
+проверки в `docs/stages/`:
+
+| Этап | Ветка | Инструкция |
+|------|-------|------------|
+| 1. Грамматика и сборка | `feature/grammar` | [stage-1-grammar.md](docs/stages/stage-1-grammar.md) |
+| 2. Разбор и трансляция | `feature/translator` | [stage-2-translator.md](docs/stages/stage-2-translator.md) |
+| 3. XML и командная строка | `feature/xml-cli` | [stage-3-xml-cli.md](docs/stages/stage-3-xml-cli.md) |
+| 4. Автоматические тесты | `feature/tests` | [stage-4-tests.md](docs/stages/stage-4-tests.md) |
+| 5. Примеры и документация | `feature/examples-docs` (= `main`) | [stage-5-examples-docs.md](docs/stages/stage-5-examples-docs.md) |
