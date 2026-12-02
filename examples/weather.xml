@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <number>1.01325e5</number>
+  <array>
+    <array>
+      <number>-12.5</number>
+      <number>31.0</number>
+    </array>
+    <array>
+      <number>-3.2</number>
+      <number>-1.8</number>
+      <number>.4</number>
+      <number>2.7</number>
+    </array>
+  </array>
+</config>

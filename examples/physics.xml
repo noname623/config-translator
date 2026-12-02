@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <number>9.80665</number>
+  <number>2.99792458e8</number>
+  <array>
+    <array>
+      <number>0</number>
+      <number>0</number>
+      <number>0</number>
+    </array>
+    <array>
+      <number>12</number>
+      <number>-3.5</number>
+      <number>.25</number>
+    </array>
+    <array>
+      <array>
+        <number>0</number>
+        <number>0</number>
+        <number>0</number>
+      </array>
+      <array/>
+    </array>
+  </array>
+</config>
